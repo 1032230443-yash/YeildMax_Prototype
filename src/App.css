@@ -1,0 +1,63 @@
+/* General App Layout */
+.App {
+  @apply text-gray-800 bg-gray-50 min-h-screen;
+}
+
+/* Brand Logo Animation */
+.App-logo {
+  height: 80px;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 25s linear;
+  }
+}
+
+/* Header Styling */
+.App-header {
+  @apply bg-gradient-to-br from-blue-50 to-blue-100 min-h-screen flex flex-col items-center justify-center text-center p-10;
+}
+
+.App-header h1 {
+  @apply text-4xl font-semibold text-gray-800 mb-4;
+}
+
+.App-header p {
+  @apply text-lg text-gray-600 max-w-md;
+}
+
+/* Links */
+.App-link {
+  @apply text-blue-600 hover:text-blue-700 transition-colors font-medium underline;
+}
+
+/* Smooth logo spin */
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom scrollbar styling for main layout */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
