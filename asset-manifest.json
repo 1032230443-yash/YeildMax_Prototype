@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/YeildMax_Prototype/static/css/main.ca24e9ff.css",
+    "main.js": "/YeildMax_Prototype/static/js/main.03e9e1f2.js",
+    "static/js/453.a76bb9c0.chunk.js": "/YeildMax_Prototype/static/js/453.a76bb9c0.chunk.js",
+    "static/media/logo.svg": "/YeildMax_Prototype/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/YeildMax_Prototype/index.html",
+    "main.ca24e9ff.css.map": "/YeildMax_Prototype/static/css/main.ca24e9ff.css.map",
+    "main.03e9e1f2.js.map": "/YeildMax_Prototype/static/js/main.03e9e1f2.js.map",
+    "453.a76bb9c0.chunk.js.map": "/YeildMax_Prototype/static/js/453.a76bb9c0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ca24e9ff.css",
+    "static/js/main.03e9e1f2.js"
+  ]
+}
